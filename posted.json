@@ -3382,5 +3382,53 @@
     "title": "Improving performance with HTTP streaming",
     "link": "https://airbnb.tech/web/improving-performance-with-http-streaming/",
     "publishedAt": "2023-05-17T16:48:22.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Metis: building Airbnb’s next generation data management platform",
+    "link": "https://airbnb.tech/data/metis-building-airbnbs-next-generation-data-management-platform/",
+    "publishedAt": "2023-06-08T17:09:03.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Chronon — a declarative feature engineering framework",
+    "link": "https://airbnb.tech/data/chronon-a-declarative-feature-engineering-framework/",
+    "publishedAt": "2023-07-11T18:48:31.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Riverbed: optimizing data access at Airbnb’s scale",
+    "link": "https://airbnb.tech/data/riverbed-optimizing-data-access-at-airbnbs-scale/",
+    "publishedAt": "2023-07-25T18:46:01.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Unlocking SwiftUI at Airbnb",
+    "link": "https://airbnb.tech/mobile/unlocking-swiftui-at-airbnb/",
+    "publishedAt": "2023-09-21T17:02:37.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Wisdom of unstructured data: building Airbnb’s Listing Knowledge from big text data",
+    "link": "https://airbnb.tech/data/wisdom-of-unstructured-data-building-airbnbs-listing-knowledge-from-big-text-data/",
+    "publishedAt": "2023-11-15T17:02:20.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Data Quality Score: the next chapter of data quality at Airbnb",
+    "link": "https://airbnb.tech/data/data-quality-score-the-next-chapter-of-data-quality-at-airbnb/",
+    "publishedAt": "2023-11-28T19:37:19.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Transforming CRM DevOps at Airbnb: a powerful framework for continuous delivery",
+    "link": "https://airbnb.tech/infrastructure/transforming-crm-devops-at-airbnb-a-powerful-framework-for-continuous-delivery/",
+    "publishedAt": "2023-11-29T17:01:55.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Airbnb at KDD 2023",
+    "link": "https://airbnb.tech/ai-ml/airbnb-at-kdd-2023/",
+    "publishedAt": "2023-12-22T19:59:03.000Z"
   }
 ]
