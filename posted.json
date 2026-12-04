@@ -3478,5 +3478,53 @@
     "title": "Rethinking text resizing on web",
     "link": "https://airbnb.tech/web/rethinking-text-resizing-on-web/",
     "publishedAt": "2024-05-16T17:24:12.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "How Airbnb smoothly upgrades React",
+    "link": "https://airbnb.tech/web/how-airbnb-smoothly-upgrades-react/",
+    "publishedAt": "2024-07-23T17:02:35.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Apache Flink® on Kubernetes",
+    "link": "https://airbnb.tech/open-source/apache-flink-on-kubernetes/",
+    "publishedAt": "2024-07-31T17:04:52.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Personal data classification",
+    "link": "https://airbnb.tech/data/personal-data-classification/",
+    "publishedAt": "2024-08-19T16:43:29.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Building Postcards for “Airbnb” scale",
+    "link": "https://airbnb.tech/web/building-postcards-for-airbnb-scale/",
+    "publishedAt": "2024-08-28T16:01:39.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Riverbed data hydration — Part 1",
+    "link": "https://airbnb.tech/data/riverbed-data-hydration-part-1/",
+    "publishedAt": "2024-09-10T16:01:28.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Sandcastle: data/AI apps for everyone",
+    "link": "https://airbnb.tech/ai-ml/sandcastle-data-ai-apps-for-everyone/",
+    "publishedAt": "2024-09-24T17:01:44.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Automation Platform v2: improving conversational AI at Airbnb",
+    "link": "https://airbnb.tech/ai-ml/automation-platform-v2-improving-conversational-ai-at-airbnb/",
+    "publishedAt": "2024-10-28T17:02:24.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Transforming location retrieval at Airbnb: a journey from heuristics to reinforcement learning",
+    "link": "https://airbnb.tech/ai-ml/transforming-location-retrieval-at-airbnb-a-journey-from-heuristics-to-reinforcement-learning/",
+    "publishedAt": "2024-11-11T18:14:35.000Z"
   }
 ]
