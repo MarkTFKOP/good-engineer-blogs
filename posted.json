@@ -3430,5 +3430,53 @@
     "title": "Airbnb at KDD 2023",
     "link": "https://airbnb.tech/ai-ml/airbnb-at-kdd-2023/",
     "publishedAt": "2023-12-22T19:59:03.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Migrating our iOS build system from Buck to Bazel",
+    "link": "https://airbnb.tech/mobile/migrating-our-ios-build-system-from-buck-to-bazel/",
+    "publishedAt": "2024-02-01T17:20:20.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Introducing Trio | Part I",
+    "link": "https://airbnb.tech/mobile/introducing-trio-part-i/",
+    "publishedAt": "2024-03-28T17:02:31.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Introducing Trio | Part II",
+    "link": "https://airbnb.tech/mobile/introducing-trio-part-ii/",
+    "publishedAt": "2024-04-04T16:52:13.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Chronon, Airbnb’s ML feature platform, is now open source",
+    "link": "https://airbnb.tech/data/chronon-airbnbs-ml-feature-platform-is-now-open-source/",
+    "publishedAt": "2024-04-08T17:18:18.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Introducing Trio | Part III",
+    "link": "https://airbnb.tech/mobile/introducing-trio-part-iii/",
+    "publishedAt": "2024-04-11T17:33:20.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Airbnb Brandometer: powering brand perception measurement on social media data with AI",
+    "link": "https://airbnb.tech/ai-ml/airbnb-brandometer-powering-brand-perception-measurement-on-social-media-data-with-ai/",
+    "publishedAt": "2024-04-26T16:01:16.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Animations: bringing the Host Passport to life on iOS",
+    "link": "https://airbnb.tech/mobile/animations-bringing-the-host-passport-to-life-on-ios/",
+    "publishedAt": "2024-05-07T17:15:23.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Rethinking text resizing on web",
+    "link": "https://airbnb.tech/web/rethinking-text-resizing-on-web/",
+    "publishedAt": "2024-05-16T17:24:12.000Z"
   }
 ]
