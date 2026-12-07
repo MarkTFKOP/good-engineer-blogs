@@ -3526,5 +3526,53 @@
     "title": "Transforming location retrieval at Airbnb: a journey from heuristics to reinforcement learning",
     "link": "https://airbnb.tech/ai-ml/transforming-location-retrieval-at-airbnb-a-journey-from-heuristics-to-reinforcement-learning/",
     "publishedAt": "2024-11-11T18:14:35.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Adopting Bazel for web at scale",
+    "link": "https://airbnb.tech/web/adopting-bazel-for-web-at-scale/",
+    "publishedAt": "2024-11-12T18:22:17.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Airbnb’s AI-powered photo tour using Vision Transformer",
+    "link": "https://airbnb.tech/ai-ml/airbnbs-ai-powered-photo-tour-using-vision-transformer/",
+    "publishedAt": "2024-11-13T17:39:08.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Building a User Signals Platform at Airbnb",
+    "link": "https://airbnb.tech/ai-ml/building-a-user-signals-platform-at-airbnb/",
+    "publishedAt": "2024-11-20T19:27:27.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "From data to insights: segmenting Airbnb’s supply",
+    "link": "https://airbnb.tech/data/from-data-to-insights-segmenting-airbnbs-supply/",
+    "publishedAt": "2024-11-25T18:02:21.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Airbnb at KDD 2024",
+    "link": "https://airbnb.tech/ai-ml/airbnb-at-kdd-2024/",
+    "publishedAt": "2024-12-17T18:02:43.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "My Journey to Airbnb — Veerabahu Chandran",
+    "link": "https://airbnb.tech/people/my-journey-to-airbnb-veerabahu-chandran/",
+    "publishedAt": "2025-01-09T08:28:37.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "My Journey to Airbnb — Michael Kinoti",
+    "link": "https://airbnb.tech/people/my-journey-to-airbnb-michael-kinoti/",
+    "publishedAt": "2025-01-13T19:43:44.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "How Airbnb measures listing lifetime value",
+    "link": "https://airbnb.tech/ai-ml/how-airbnb-measures-listing-lifetime-value/",
+    "publishedAt": "2025-04-01T21:29:00.000Z"
   }
 ]
