@@ -3574,5 +3574,53 @@
     "title": "How Airbnb measures listing lifetime value",
     "link": "https://airbnb.tech/ai-ml/how-airbnb-measures-listing-lifetime-value/",
     "publishedAt": "2025-04-01T21:29:00.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Embedding-based retrieval for Airbnb Search",
+    "link": "https://airbnb.tech/ai-ml/embedding-based-retrieval-for-airbnb-search/",
+    "publishedAt": "2025-04-01T22:03:59.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Accelerating large-scale test migration with LLMs",
+    "link": "https://airbnb.tech/infrastructure/accelerating-large-scale-test-migration-with-llms/",
+    "publishedAt": "2025-04-01T22:07:35.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Listening, learning, and helping at scale: how machine learning transforms Airbnb’s voice support experience",
+    "link": "https://airbnb.tech/ai-ml/listening-learning-and-helping-at-scale-how-machine-learning-transforms-airbnbs-voice-support-experience/",
+    "publishedAt": "2025-06-03T22:50:25.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Load testing with Impulse at Airbnb",
+    "link": "https://airbnb.tech/infrastructure/load-testing-with-impulse-at-airbnb/",
+    "publishedAt": "2025-08-11T16:32:30.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Understanding and improving SwiftUI performance",
+    "link": "https://airbnb.tech/mobile/understanding-and-improving-swiftui-performance/",
+    "publishedAt": "2025-08-11T16:39:35.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Achieving high availability with distributed database on Kubernetes at Airbnb",
+    "link": "https://airbnb.tech/infrastructure/achieving-high-availability-with-distributed-database-on-kubernetes-at-airbnb/",
+    "publishedAt": "2025-08-11T16:42:35.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Seamless Istio upgrades at scale",
+    "link": "https://airbnb.tech/infrastructure/seamless-istio-upgrades-at-scale/",
+    "publishedAt": "2025-08-11T16:44:53.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Migrating Airbnb’s JVM monorepo to Bazel",
+    "link": "https://airbnb.tech/infrastructure/migrating-airbnbs-jvm-monorepo-to-bazel/",
+    "publishedAt": "2025-09-17T17:49:04.000Z"
   }
 ]
