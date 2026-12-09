@@ -3622,5 +3622,53 @@
     "title": "Migrating Airbnb’s JVM monorepo to Bazel",
     "link": "https://airbnb.tech/infrastructure/migrating-airbnbs-jvm-monorepo-to-bazel/",
     "publishedAt": "2025-09-17T17:49:04.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Viaduct, five years on: modernizing the data-oriented service mesh",
+    "link": "https://airbnb.tech/infrastructure/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh/",
+    "publishedAt": "2025-09-17T17:52:36.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "GraphQL data mocking at scale with LLMs and @generateMock",
+    "link": "https://airbnb.tech/infrastructure/graphql-data-mocking-at-scale-with-llms-and-generatemock/",
+    "publishedAt": "2025-11-04T20:59:45.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "My Journey to Airbnb — Peter Coles",
+    "link": "https://airbnb.tech/people/my-journey-to-airbnb-peter-coles/",
+    "publishedAt": "2026-01-30T17:51:36.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "My Journey to Airbnb — Anna Sulkina",
+    "link": "https://airbnb.tech/infrastructure/my-journey-to-airbnb-anna-sulkina/",
+    "publishedAt": "2026-02-25T18:29:27.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Safeguarding dynamic configuration changes at scale",
+    "link": "https://airbnb.tech/infrastructure/safeguarding-dynamic-configuration-changes-at-scale/",
+    "publishedAt": "2026-02-25T18:34:20.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Academic publications & Airbnb Tech: 2025 year in review",
+    "link": "https://airbnb.tech/infrastructure/academic-publications-airbnb-tech-2025-year-in-review/",
+    "publishedAt": "2026-02-25T18:35:57.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Pay as a Local",
+    "link": "https://airbnb.tech/payments/pay-as-a-local/",
+    "publishedAt": "2026-02-25T18:40:17.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "From static rate limiting to adaptive traffic management in Airbnb’s key-value store",
+    "link": "https://airbnb.tech/infrastructure/from-static-rate-limiting-to-adaptive-traffic-management-in-airbnbs-key-value-store/",
+    "publishedAt": "2026-02-25T18:44:11.000Z"
   }
 ]
