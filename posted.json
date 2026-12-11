@@ -3718,5 +3718,53 @@
     "title": "Building a high-volume metrics pipeline with OpenTelemetry and vmagent",
     "link": "https://airbnb.tech/infrastructure/building-a-high-volume-metrics-pipeline-with-opentelemetry-and-vmagent/",
     "publishedAt": "2026-04-16T20:42:56.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Privacy-first connections: empowering social experiences at Airbnb",
+    "link": "https://airbnb.tech/data/privacy-first-connections-empowering-social-experiences-at-airbnb/",
+    "publishedAt": "2026-04-16T20:46:58.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Building a fault-tolerant metrics storage system at Airbnb",
+    "link": "https://airbnb.tech/infrastructure/building-a-fault-tolerant-metrics-storage-system-at-airbnb/",
+    "publishedAt": "2026-04-21T18:26:29.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Skipper: building Airbnb’s embedded workflow engine",
+    "link": "https://airbnb.tech/infrastructure/skipper-building-airbnbs-embedded-workflow-engine/",
+    "publishedAt": "2026-04-29T14:56:13.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Monitoring reliably at scale",
+    "link": "https://airbnb.tech/infrastructure/monitoring-reliably-at-scale/",
+    "publishedAt": "2026-05-07T22:15:41.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "De-identifying text at scale: how Airbnb protects personal data in AI training",
+    "link": "https://airbnb.tech/ai-ml/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training/",
+    "publishedAt": "2026-11-17T18:01:03.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
+    "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+    "publishedAt": "2026-11-30T16:30:57.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-11-30T17:01:05.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Post-quantum cryptography is still safe",
+    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "publishedAt": "2026-12-01T01:04:14.000Z"
   }
 ]
