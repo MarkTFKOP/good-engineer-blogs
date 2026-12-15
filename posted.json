@@ -3814,5 +3814,53 @@
     "title": "How Airbnb evaluates coding models",
     "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/",
     "publishedAt": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+    "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+    "publishedAt": "2026-12-02T18:00:15.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "link": "https://blog.cloudflare.com/project-quantum-leap/",
+    "publishedAt": "2026-12-03T12:13:29.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "Workflows and Durable Execution: Beyond Request-Response",
+    "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+    "publishedAt": "2026-12-03T16:30:44.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "We're hiring at ByteByteGo",
+    "link": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+    "publishedAt": "2026-12-04T16:02:11.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+    "publishedAt": "2026-12-04T18:56:54.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "publishedAt": "2026-12-05T16:30:58.000Z"
+  },
+  {
+    "source": "Martin Fowler",
+    "title": "Fragments: December  5",
+    "link": "https://martinfowler.com/fragments/2026-12-05.html",
+    "publishedAt": "2026-12-06T01:10:00.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "What Is Machine Unlearning And How It Works",
+    "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+    "publishedAt": "2026-12-07T16:31:03.000Z"
   }
 ]
