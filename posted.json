@@ -3862,5 +3862,53 @@
     "title": "What Is Machine Unlearning And How It Works",
     "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
     "publishedAt": "2026-12-07T16:31:03.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "publishedAt": "2026-12-07T17:00:57.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-07T17:01:02.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+    "publishedAt": "2026-12-07T17:06:43.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Understood, unaligned, or unrouted? Three failures behind one multilingual refusal rate",
+    "link": "https://airbnb.tech/ai-ml/understood-unaligned-or-unrouted/",
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "How Can a Small LLM Outsmart a Bigger Model",
+    "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+    "publishedAt": "2026-12-08T16:30:50.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Making sites using Cloudflare easier to find",
+    "link": "https://blog.cloudflare.com/ai-discovery/",
+    "publishedAt": "2026-12-08T19:06:08.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "publishedAt": "2026-12-09T14:00:00.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "publishedAt": "2026-12-09T14:00:00.000Z"
   }
 ]
