@@ -3958,5 +3958,53 @@
     "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
     "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
     "publishedAt": "2026-12-10T18:00:32.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "publishedAt": "2026-12-11T14:00:00.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "link": "https://blog.cloudflare.com/pq-your-domain/",
+    "publishedAt": "2026-12-11T15:59:41.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "Domain-Driven Design (DDD) Demystified",
+    "link": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "publishedAt": "2026-12-11T16:31:06.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-11T17:01:03.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+    "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+    "publishedAt": "2026-12-12T16:30:42.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+    "link": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+    "publishedAt": "2026-12-13T17:11:33.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Programmable Flow Protection is now generally available",
+    "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "publishedAt": "2026-12-14T14:00:00.000Z"
+  },
+  {
+    "source": "AWS Blog",
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+    "publishedAt": "2026-12-14T16:30:02.000Z"
   }
 ]
