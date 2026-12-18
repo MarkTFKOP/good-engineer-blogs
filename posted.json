@@ -4054,5 +4054,53 @@
     "title": "How Netflix Sees Inside GenAI Requests",
     "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
     "publishedAt": "2026-12-15T18:05:43.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "Isolating, observing and controlling AI agents",
+    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-15T18:05:53.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "publishedAt": "2026-12-16T14:00:00.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "publishedAt": "2026-12-16T14:00:00.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "publishedAt": "2026-12-16T14:01:07.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+    "link": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+    "publishedAt": "2026-12-16T16:30:39.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "publishedAt": "2026-12-17T00:30:37.000Z"
+  },
+  {
+    "source": "Martin Fowler",
+    "title": "Owning the story and outsourcing visuals to AI",
+    "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "publishedAt": "2026-12-17T14:36:00.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "FanOut and FanIn: Two Shapes of Distribution",
+    "link": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+    "publishedAt": "2026-12-17T16:30:41.000Z"
   }
 ]
