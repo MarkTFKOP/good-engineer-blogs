@@ -4006,5 +4006,53 @@
     "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
     "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
     "publishedAt": "2026-12-14T16:30:02.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+    "link": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+    "publishedAt": "2026-12-14T16:30:43.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "publishedAt": "2026-12-14T16:59:59.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "publishedAt": "2026-12-14T17:00:41.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "publishedAt": "2026-12-14T17:16:25.000Z"
+  },
+  {
+    "source": "Airbnb Engineering",
+    "title": "Beyond the MLP: Sequence modeling for search filter ranking at Airbnb",
+    "link": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "source": "Martin Fowler",
+    "title": "Fragments: December 15",
+    "link": "https://martinfowler.com/fragments/2026-12-15.html",
+    "publishedAt": "2026-12-15T14:29:00.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "Inside Microsoft’s AI Agent Platform",
+    "link": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+    "publishedAt": "2026-12-15T16:30:50.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-15T18:05:43.000Z"
   }
 ]
