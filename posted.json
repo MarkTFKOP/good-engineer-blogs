@@ -4102,5 +4102,23 @@
     "title": "FanOut and FanIn: Two Shapes of Distribution",
     "link": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
     "publishedAt": "2026-12-17T16:30:41.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Observing BGP during an RPKI outage",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "publishedAt": "2026-12-18T16:45:08.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-19T11:16:31.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "EP237: Top AI Lab Model Families",
+    "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+    "publishedAt": "2026-12-19T16:31:17.000Z"
   }
 ]
