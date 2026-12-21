@@ -4120,5 +4120,29 @@
     "title": "EP237: Top AI Lab Model Families",
     "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
     "publishedAt": "2026-12-19T16:31:17.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Introducing global rate limiting",
+    "link": "https://blog.cloudflare.com/global-rate-limiting/",
+    "publishedAt": "2026-12-21T14:00:00.000Z"
+  },
+  {
+    "source": "Meta Engineering",
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "publishedAt": "2026-12-21T17:00:08.000Z"
+  },
+  {
+    "source": "Netflix Tech Blog",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "publishedAt": "2026-12-21T18:20:37.000Z"
+  },
+  {
+    "source": "Martin Fowler",
+    "title": "Fragments: December 21",
+    "link": "https://martinfowler.com/fragments/2026-12-21.html",
+    "publishedAt": "2026-12-21T20:38:00.000Z"
   }
 ]
