@@ -4162,5 +4162,11 @@
     "title": "How we built UDP flood protection for Cloudflare Realtime",
     "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
     "publishedAt": "2026-12-22T18:28:16.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "link": "https://blog.cloudflare.com/autonomous-waf/",
+    "publishedAt": "2026-12-22T20:50:57.000Z"
   }
 ]
