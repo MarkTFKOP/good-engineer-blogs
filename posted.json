@@ -4168,5 +4168,11 @@
     "title": "Introducing Autonomous WAF: The attack is in the pattern",
     "link": "https://blog.cloudflare.com/autonomous-waf/",
     "publishedAt": "2026-12-22T20:50:57.000Z"
+  },
+  {
+    "source": "Cloudflare Blog",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "publishedAt": "2026-12-23T20:11:04.000Z"
   }
 ]
