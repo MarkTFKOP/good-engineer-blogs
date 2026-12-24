@@ -4174,5 +4174,11 @@
     "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
     "link": "https://blog.cloudflare.com/tepd-disaggregation/",
     "publishedAt": "2026-12-23T20:11:04.000Z"
+  },
+  {
+    "source": "ByteByteGo",
+    "title": "The Different Database Shapes and Why They Exist",
+    "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+    "publishedAt": "2026-12-24T16:30:54.000Z"
   }
 ]
